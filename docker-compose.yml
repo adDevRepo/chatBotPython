@@ -1,0 +1,15 @@
+services:
+
+  chatbot:
+    build: .
+
+    container_name: chatbot-python
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - .:/app
+
+    stdin_open: true
+    tty: true

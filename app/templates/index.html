@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot</title>
+</head>
+<body>
+
+    <h1>Mon Chatbot 🤖</h1>
+
+    <div>
+
+        {% for message in conversation %}
+
+            <p>
+                <strong>Vous :</strong>
+                {{ message.user }}
+            </p>
+
+            <p>
+                <strong>Bot :</strong>
+                {{ message.bot }}
+            </p>
+
+            <hr>
+
+        {% endfor %}
+
+    </div>
+
+    <form action="/chat" method="post">
+
+        <input
+            type="text"
+            name="message"
+            placeholder="Votre message"
+        >
+
+        <button type="submit">
+            Envoyer
+        </button>
+
+    </form>
+
+</body>
+</html>
